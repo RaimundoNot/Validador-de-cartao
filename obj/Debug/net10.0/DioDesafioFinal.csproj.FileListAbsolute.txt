@@ -1,0 +1,15 @@
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\bin\Debug\net10.0\DioDesafioFinal.exe
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\bin\Debug\net10.0\DioDesafioFinal.deps.json
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\bin\Debug\net10.0\DioDesafioFinal.runtimeconfig.json
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\bin\Debug\net10.0\DioDesafioFinal.dll
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\bin\Debug\net10.0\DioDesafioFinal.pdb
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.AssemblyInfoInputs.cache
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.AssemblyInfo.cs
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.csproj.CoreCompileInputs.cache
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.sourcelink.json
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.dll
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\refint\DioDesafioFinal.dll
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.pdb
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\DioDesafioFinal.genruntimeconfig.cache
+C:\Users\RENATA\Desktop\ProjetosDeProgramação\DioDesafioFinal\obj\Debug\net10.0\ref\DioDesafioFinal.dll
